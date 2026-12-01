@@ -3,7 +3,7 @@
 **Comparative Analysis of Chunking Strategies and Embedding Models on RAG Retrieval**
 
 Mini Project · Prompt Engineering and Optimization for Generative AI (UE24AM343AB5)
-B.Tech CSE (AI & ML), Semester 5 · **Team 10**
+B.Tech CSE (AI & ML), Semester 5 · **Team 8**
 
 | Name | SRN |
 |---|---|
@@ -71,7 +71,7 @@ src/figures.py       report figures
 app.py               Streamlit demo
 results/             benchmark_results.csv (64 rows), per_query.csv, chunk_stats.csv, summary.json, stats.json
 figures/             generated charts
-report/              the IEEE-format paper and the full project report (Team10_Report.pdf), with generators
+report/              the IEEE-format paper and the full project report (Team8_Report.pdf), with generators
 deck/                the final-review slides (PPTX and PDF) and their generator
 run_all.py           rebuild the pipeline end to end (use --skip-deck; see the last section)
 ```

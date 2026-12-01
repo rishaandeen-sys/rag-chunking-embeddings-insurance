@@ -259,7 +259,7 @@ cover.push(C("Mini Project Report", 24));
 cover.push(C("UE24AM343AB5: Prompt Engineering and Optimization for Generative AI", 24, { after: 900 }));
 cover.push(C("Clause-Level Retrieval over Health-Insurance Policy Wordings", 36, { bold: true, after: 80 }));
 cover.push(C("A Comparative Analysis of Chunking Strategies and Embedding Models on RAG Retrieval", 24, { italics: true, after: 800 }));
-cover.push(C("Team 10", 26, { bold: true, after: 120 }));
+cover.push(C("Team 8", 26, { bold: true, after: 120 }));
 cover.push(table(["Name", "SRN", "Role"], [
   ["Ralph Ethan D’Souza", "PES2UG24AM131", "P1: Problem framing, scope and corpus"],
   ["Rishaan Deen", "PES2UG24AM134", "P2: System architecture and evaluation design"],
@@ -728,7 +728,7 @@ const footer = new Footer({ children: [new Paragraph({ alignment: AlignmentType.
 const PAGE = { size: { width: 11906, height: 16838 }, margin: { top: 1300, bottom: 1300, left: 1440, right: 1440 } };
 
 const doc = new Document({
-  creator: "Team 10",
+  creator: "Team 8",
   title: "Clause-Level Retrieval over Health-Insurance Policy Wordings",
   styles: { default: { document: { run: { font: SERIF, size: BODY } } } },
   numbering: { config: [
@@ -747,7 +747,7 @@ const doc = new Document({
 // write the heading list for the page-number measurement step
 fs.writeFileSync(path.join(ROOT, "report", "_full_toc_entries.json"), JSON.stringify(TOC_ENTRIES, null, 1));
 Packer.toBuffer(doc).then((buf) => {
-  const out = path.join(ROOT, "report", "Team10_Report.docx");
+  const out = path.join(ROOT, "report", "Team8_Report.docx");
   fs.writeFileSync(out, buf);
   console.log(`wrote ${out}  (${(buf.length / 1024).toFixed(0)} KB)  tables=${tableNo} figures=${figNo} toc-entries=${TOC_ENTRIES.length}`);
 });

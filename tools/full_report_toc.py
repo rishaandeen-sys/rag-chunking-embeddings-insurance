@@ -13,7 +13,7 @@ import fitz
 
 ROOT = Path(__file__).resolve().parents[1]
 entries = json.loads((ROOT / "report" / "_full_toc_entries.json").read_text(encoding="utf8"))
-pdf = fitz.open(ROOT / "report" / "Team10_Report.pdf")
+pdf = fitz.open(ROOT / "report" / "Team8_Report.pdf")
 
 norm = lambda s: re.sub(r"\s+", " ", s.replace("–", "-").replace("—", "-")).strip()
 lines = []  # (page_index, line)
