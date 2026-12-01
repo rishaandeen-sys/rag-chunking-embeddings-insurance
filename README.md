@@ -69,9 +69,9 @@ src/benchmark.py     the full experimental grid
 src/summarise.py     condenses results into results/summary.json
 src/figures.py       report figures
 app.py               Streamlit demo
-results/             benchmark_results.csv (64 rows), per_query.csv, chunk_stats.csv, summary.json
+results/             benchmark_results.csv (64 rows), per_query.csv, chunk_stats.csv, summary.json, stats.json
 figures/             generated charts
-report/              the IEEE-format report (PDF and DOCX) and its generator
+report/              the IEEE-format paper and the full project report (Team10_Report.pdf), with generators
 deck/                the final-review slides (PPTX and PDF) and their generator
 run_all.py           rebuild the pipeline end to end (use --skip-deck; see the last section)
 ```

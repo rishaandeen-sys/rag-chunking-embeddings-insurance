@@ -1,0 +1,443 @@
+[
+ {
+  "key": "I",
+  "label": "I",
+  "title": "Introduction",
+  "level": 0,
+  "find": "I. INTRODUCTION"
+ },
+ {
+  "key": "I-A",
+  "label": "I-A",
+  "title": "Background",
+  "level": 1,
+  "find": "A. Background"
+ },
+ {
+  "key": "I-B",
+  "label": "I-B",
+  "title": "Problem statement",
+  "level": 1,
+  "find": "B. Problem statement"
+ },
+ {
+  "key": "I-C",
+  "label": "I-C",
+  "title": "Motivation",
+  "level": 1,
+  "find": "C. Motivation"
+ },
+ {
+  "key": "I-D",
+  "label": "I-D",
+  "title": "Objectives",
+  "level": 1,
+  "find": "D. Objectives"
+ },
+ {
+  "key": "I-E",
+  "label": "I-E",
+  "title": "Research questions",
+  "level": 1,
+  "find": "E. Research questions"
+ },
+ {
+  "key": "I-F",
+  "label": "I-F",
+  "title": "Scope",
+  "level": 1,
+  "find": "F. Scope"
+ },
+ {
+  "key": "I-G",
+  "label": "I-G",
+  "title": "Organisation of the report",
+  "level": 1,
+  "find": "G. Organisation of the report"
+ },
+ {
+  "key": "II",
+  "label": "II",
+  "title": "Literature Survey",
+  "level": 0,
+  "find": "II. LITERATURE SURVEY"
+ },
+ {
+  "key": "II-A",
+  "label": "II-A",
+  "title": "Retrieval-augmented generation",
+  "level": 1,
+  "find": "A. Retrieval-augmented generation"
+ },
+ {
+  "key": "II-B",
+  "label": "II-B",
+  "title": "Chunking strategies",
+  "level": 1,
+  "find": "B. Chunking strategies"
+ },
+ {
+  "key": "II-C",
+  "label": "II-C",
+  "title": "Embedding models",
+  "level": 1,
+  "find": "C. Embedding models"
+ },
+ {
+  "key": "II-D",
+  "label": "II-D",
+  "title": "Lexical, hybrid and re-ranked retrieval",
+  "level": 1,
+  "find": "D. Lexical, hybrid and re-ranked retrieval"
+ },
+ {
+  "key": "II-E",
+  "label": "II-E",
+  "title": "Evaluation",
+  "level": 1,
+  "find": "E. Evaluation"
+ },
+ {
+  "key": "II-F",
+  "label": "II-F",
+  "title": "Summary and research gap",
+  "level": 1,
+  "find": "F. Summary and research gap"
+ },
+ {
+  "key": "III",
+  "label": "III",
+  "title": "System Design",
+  "level": 0,
+  "find": "III. SYSTEM DESIGN"
+ },
+ {
+  "key": "III-A",
+  "label": "III-A",
+  "title": "Architecture",
+  "level": 1,
+  "find": "A. Architecture"
+ },
+ {
+  "key": "III-B",
+  "label": "III-B",
+  "title": "Components",
+  "level": 1,
+  "find": "B. Components"
+ },
+ {
+  "key": "III-C",
+  "label": "III-C",
+  "title": "Design decisions",
+  "level": 1,
+  "find": "C. Design decisions"
+ },
+ {
+  "key": "IV",
+  "label": "IV",
+  "title": "Data Collection and Preparation",
+  "level": 0,
+  "find": "IV. DATA COLLECTION AND PREPARATION"
+ },
+ {
+  "key": "IV-A",
+  "label": "IV-A",
+  "title": "Corpus",
+  "level": 1,
+  "find": "A. Corpus"
+ },
+ {
+  "key": "IV-B",
+  "label": "IV-B",
+  "title": "Text extraction and cleaning",
+  "level": 1,
+  "find": "B. Text extraction and cleaning"
+ },
+ {
+  "key": "IV-C",
+  "label": "IV-C",
+  "title": "Gold set",
+  "level": 1,
+  "find": "C. Gold set"
+ },
+ {
+  "key": "IV-D",
+  "label": "IV-D",
+  "title": "Question types",
+  "level": 1,
+  "find": "D. Question types"
+ },
+ {
+  "key": "V",
+  "label": "V",
+  "title": "Methodology",
+  "level": 0,
+  "find": "V. METHODOLOGY"
+ },
+ {
+  "key": "V-A",
+  "label": "V-A",
+  "title": "Chunking strategies",
+  "level": 1,
+  "find": "A. Chunking strategies"
+ },
+ {
+  "key": "V-B",
+  "label": "V-B",
+  "title": "Embedding configurations",
+  "level": 1,
+  "find": "B. Embedding configurations"
+ },
+ {
+  "key": "V-C",
+  "label": "V-C",
+  "title": "Retrieval and fusion",
+  "level": 1,
+  "find": "C. Retrieval and fusion"
+ },
+ {
+  "key": "V-D",
+  "label": "V-D",
+  "title": "Evaluation protocol and metrics",
+  "level": 1,
+  "find": "D. Evaluation protocol and metrics"
+ },
+ {
+  "key": "V-E",
+  "label": "V-E",
+  "title": "Experimental controls",
+  "level": 1,
+  "find": "E. Experimental controls"
+ },
+ {
+  "key": "V-F",
+  "label": "V-F",
+  "title": "Statistics",
+  "level": 1,
+  "find": "F. Statistics"
+ },
+ {
+  "key": "VI",
+  "label": "VI",
+  "title": "Implementation",
+  "level": 0,
+  "find": "VI. IMPLEMENTATION"
+ },
+ {
+  "key": "VI-A",
+  "label": "VI-A",
+  "title": "Repository structure",
+  "level": 1,
+  "find": "A. Repository structure"
+ },
+ {
+  "key": "VI-B",
+  "label": "VI-B",
+  "title": "Ingestion",
+  "level": 1,
+  "find": "B. Ingestion"
+ },
+ {
+  "key": "VI-C",
+  "label": "VI-C",
+  "title": "Chunkers",
+  "level": 1,
+  "find": "C. Chunkers"
+ },
+ {
+  "key": "VI-D",
+  "label": "VI-D",
+  "title": "Embedders and caching",
+  "level": 1,
+  "find": "D. Embedders and caching"
+ },
+ {
+  "key": "VI-E",
+  "label": "VI-E",
+  "title": "Retrievers",
+  "level": 1,
+  "find": "E. Retrievers"
+ },
+ {
+  "key": "VI-F",
+  "label": "VI-F",
+  "title": "Scoring and gold-set verification",
+  "level": 1,
+  "find": "F. Scoring and gold-set verification"
+ },
+ {
+  "key": "VI-G",
+  "label": "VI-G",
+  "title": "Demo application",
+  "level": 1,
+  "find": "G. Demo application"
+ },
+ {
+  "key": "VII",
+  "label": "VII",
+  "title": "Experimental Setup",
+  "level": 0,
+  "find": "VII. EXPERIMENTAL SETUP"
+ },
+ {
+  "key": "VIII",
+  "label": "VIII",
+  "title": "Results",
+  "level": 0,
+  "find": "VIII. RESULTS"
+ },
+ {
+  "key": "VIII-A",
+  "label": "VIII-A",
+  "title": "Chunking strategy (RQ1)",
+  "level": 1,
+  "find": "A. Chunking strategy (RQ1)"
+ },
+ {
+  "key": "VIII-B",
+  "label": "VIII-B",
+  "title": "Embedding models and Matryoshka truncation (RQ2)",
+  "level": 1,
+  "find": "B. Embedding models and Matryoshka truncation (RQ2)"
+ },
+ {
+  "key": "VIII-C",
+  "label": "VIII-C",
+  "title": "Retrieval mode and question type (RQ3)",
+  "level": 1,
+  "find": "C. Retrieval mode and question type (RQ3)"
+ },
+ {
+  "key": "VIII-D",
+  "label": "VIII-D",
+  "title": "Re-ranking and its cost (RQ4)",
+  "level": 1,
+  "find": "D. Re-ranking and its cost (RQ4)"
+ },
+ {
+  "key": "VIII-E",
+  "label": "VIII-E",
+  "title": "The best configuration, with uncertainty",
+  "level": 1,
+  "find": "E. The best configuration, with uncertainty"
+ },
+ {
+  "key": "VIII-F",
+  "label": "VIII-F",
+  "title": "Decision matrix",
+  "level": 1,
+  "find": "F. Decision matrix"
+ },
+ {
+  "key": "VIII-G",
+  "label": "VIII-G",
+  "title": "A correction to the parent–child scoring",
+  "level": 1,
+  "find": "G. A correction to the parent–child scoring"
+ },
+ {
+  "key": "VIII-H",
+  "label": "VIII-H",
+  "title": "Error analysis",
+  "level": 1,
+  "find": "H. Error analysis"
+ },
+ {
+  "key": "VIII-I",
+  "label": "VIII-I",
+  "title": "A qualitative case",
+  "level": 1,
+  "find": "I. A qualitative case"
+ },
+ {
+  "key": "VIII-J",
+  "label": "VIII-J",
+  "title": "Summary of findings",
+  "level": 1,
+  "find": "J. Summary of findings"
+ },
+ {
+  "key": "IX",
+  "label": "IX",
+  "title": "Discussion",
+  "level": 0,
+  "find": "IX. DISCUSSION"
+ },
+ {
+  "key": "IX-A",
+  "label": "IX-A",
+  "title": "Answers to the research questions",
+  "level": 1,
+  "find": "A. Answers to the research questions"
+ },
+ {
+  "key": "IX-B",
+  "label": "IX-B",
+  "title": "Comparison with prior work",
+  "level": 1,
+  "find": "B. Comparison with prior work"
+ },
+ {
+  "key": "IX-C",
+  "label": "IX-C",
+  "title": "Practical implication",
+  "level": 1,
+  "find": "C. Practical implication"
+ },
+ {
+  "key": "X",
+  "label": "X",
+  "title": "Limitations and Future Work",
+  "level": 0,
+  "find": "X. LIMITATIONS AND FUTURE WORK"
+ },
+ {
+  "key": "X-A",
+  "label": "X-A",
+  "title": "Limitations",
+  "level": 1,
+  "find": "A. Limitations"
+ },
+ {
+  "key": "X-B",
+  "label": "X-B",
+  "title": "Future work",
+  "level": 1,
+  "find": "B. Future work"
+ },
+ {
+  "key": "XI",
+  "label": "XI",
+  "title": "Conclusion",
+  "level": 0,
+  "find": "XI. CONCLUSION"
+ },
+ {
+  "key": "TEAM",
+  "label": "",
+  "title": "Team Contributions",
+  "level": 0,
+  "find": "TEAM CONTRIBUTIONS"
+ },
+ {
+  "key": "REF",
+  "label": "",
+  "title": "References",
+  "level": 0,
+  "find": "REFERENCES"
+ },
+ {
+  "key": "APPA",
+  "label": "",
+  "title": "Appendix A: The Gold Set",
+  "level": 0,
+  "find": "APPENDIX A: THE GOLD SET"
+ },
+ {
+  "key": "APPB",
+  "label": "",
+  "title": "Appendix B: Reproducing the Results",
+  "level": 0,
+  "find": "APPENDIX B: REPRODUCING THE RESULTS"
+ }
+]
